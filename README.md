@@ -1,5 +1,9 @@
 # Bank Loan Analysis
 
+## Dashboard Preview
+
+![Bank Loan Analysis Dashboard]("C:\Users\vaishnawe\OneDrive\Pictures\Screenshots\Screenshot 2026-11-30 114503.png")
+
 ## Project Overview
 This project analyzes bank loan data to understand loan applications, funded amounts, repayments, loan status, and borrower characteristics.
 
